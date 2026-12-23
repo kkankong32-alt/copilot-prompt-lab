@@ -13,9 +13,22 @@ dialog{color:inherit;border:none;width:min(680px,94vw);max-width:none;max-height
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .hero{margin:20px 0 0;border-radius:25px 25px 0 0;padding:29px 36px}.hero .art{width:33%;right:2%}.hero .copy{max-width:70%}.hero h1{font-size:clamp(32px,3.2vw,44px)}.hero p{font-size:17px}.todayLinks,.extras,.fixset,.finish,.tuning{display:flex;align-items:center;flex-wrap:wrap;gap:10px}.todayLinks{margin-top:19px}.todayLinks a,.todayLinks button,.fixset button{font-weight:750;border:1px solid #c1d3ed;background:white;color:#12356b;border-radius:12px;padding:12px 16px;font-size:17px;margin:0}.todayLinks .primary{color:white;background:#174ac5;border-color:#174ac5}.extras{margin:14px 0 0;gap:12px 24px}.extras button,.extras a{font-size:15px;margin:0;font-weight:650;color:#204579;text-decoration:underline;text-underline-offset:4px}.finish{background:#122d56;color:white;border-radius:0 0 23px 23px;justify-content:space-evenly;gap:0}.finish>*{font-size:17px;flex:1;text-align:center;font-weight:700;padding:19px 6px}.finish>*:hover{text-decoration:underline}.finish b{color:#80ead0;padding-right:7px}.tuning{margin:23px 0 34px;border-bottom:1px solid #c4d5e8;padding:0 1px 25px;gap:10px 20px}.tuning h2{font-size:23px}.tuning p{font-size:16px;color:#405570}.fixset{width:100%}.fixset button{background:#e0f6ee;color:#08584a;border-color:#bbe3d6;font-size:16px;padding:9px 16px}.tip a,#body a{text-decoration:underline;color:#134bba}.guide{margin-top:14px}.classguide{padding:17px 0}.classguide summary{cursor:pointer;font-size:20px;font-weight:bold}.hero .extras button{margin:0}
 @media(max-width:880px){.hero .copy{max-width:100%}.hero .art{display:none}.finish>*{font-size:15px}}@media(max-width:710px){.hero{padding:20px}.hero h1{font-size:28px}.hero p{font-size:15px}.todayLinks,.finish{display:grid;grid-template-columns:1fr}.todayLinks>*{text-align:center}.finish{padding:9px 0}.finish>*{text-align:left;padding:9px 20px;font-size:16px}.extras{gap:9px 13px}.fixset{display:grid;grid-template-columns:1fr 1fr}.fixset button{padding:10px 3px;font-size:14px}.tuning{gap:8px}}
+#make{margin:36px 0 20px;background:#e4f5f0;border:1px solid #c7e7dd;padding:30px 34px;border-radius:24px;color:#133b3a}
+#make .eyebrow{color:#096357;font-size:14px;margin-bottom:4px}#make h2{font-size:clamp(25px,3vw,34px)}#make>p{font-size:17px;margin:8px 0 20px}
+.mkTop,.mkFoot{display:flex;gap:9px 20px;justify-content:space-between;align-items:center;flex-wrap:wrap}.mkFoot{margin-top:20px;justify-content:flex-end}
+#make a:not(.go),.phase a{font-weight:750;text-decoration:underline;text-underline-offset:4px}
+.mkGrid,.mkPair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.mkPair{gap:14px}.mkForm,.mkPreview{display:grid;align-content:start;gap:13px;min-width:0}
+#make label{display:block;font-size:17px;font-weight:750;min-width:0}
+#make input,#make textarea{display:block;width:100%;margin-top:5px;padding:11px 14px;font-size:16px;font-weight:450;line-height:1.5;border:1px solid #aacfc4;border-radius:11px;background:white;color:#162f46;resize:vertical}
+#make input::placeholder,#make textarea::placeholder{color:#5e716f}
+.mkPreview{border-radius:17px;background:white;padding:21px;grid-template-rows:auto 1fr auto auto auto}
+#make #mkResult{background:#f3f7fa;margin:0;border:0;height:100%;min-height:190px}
+.mkPreview b,.mkPreview strong{color:#0b6051}.mkPreview button{font-size:18px;background:#066553}#make .mkGrid p{font-size:14px;line-height:1.55;color:#465f60}
+.phase{margin:0 0 16px;color:#405570}.phase a{margin-left:10px;color:#254fc0}.demoBox{margin:19px 0 28px;border-bottom:1px solid #d9e2ec;padding:0 0 18px}.demoBox summary{font-weight:750;cursor:pointer;color:#254675}.demoBox p{margin-top:12px}.hero .todayLinks .second{background:#066553;color:white;border-color:#066553}
+@media(max-width:770px){.mkGrid{grid-template-columns:minmax(0,1fr)}#make{padding:21px 16px}.mkPreview{padding:15px}.mkFoot{justify-content:flex-start}.mkPair{gap:8px}#make .mkGrid label,#make>p{font-size:16px}#make .mkTop a,.mkFoot a{font-size:14px}nav .row a:not(.go){font-size:13px}.hero .todayLinks a{font-size:16px}.demoBox .todayLinks>*{font-size:15px}}
 </style></head><body>
-<header><nav class="wrap"><a class="brand" href="#start"><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#2152ca"/><path d="M7 10Q13 9 18 13Q22 9 29 10V25Q22 24 18 28Q13 24 7 25" fill="white"/><path d="M18 13V28" stroke="#2152ca" stroke-width="2"/><circle cx="26" cy="9" r="4" fill="#ffce57"/></svg>쓰로인훈쌤</a><div class="row"><button data-help>실습 가이드</button><a href="#lib">교과 선택</a><a class="go" href="https://copilot.com/home" target="_blank" rel="noopener noreferrer">개인 Copilot ↗</a></div></nav></header>
-<main class="wrap" id="start"><section class="hero"><div class="copy"><div class="eyebrow">오늘의 실습　 /　사회 3-2 · 107쪽</div><h1>교과서 한 장으로 만드는<br><span>디지털 활동지</span></h1><p>패들렛 <b>02</b>에서 ① PDF 한 장을 받고, 아래 프롬프트를 복사하세요.<br>Copilot 일반 채팅에서 <b>＋ → 이미지 및 파일 업로드</b> 후 붙여넣으세요.</p><div class="todayLinks"><a href="https://padlet.com/kkankong32/padlet-s026m8zhpbuhb0xcqvj9" class="" target="_blank" rel="noopener noreferrer">① 패들렛에서 PDF 받기 ↗</a><button class="primary" id="tripCopy">② 프롬프트 복사</button><a href="https://copilot.com/home" class="" target="_blank" rel="noopener noreferrer">③ Copilot 열기 ↗</a></div><div class="extras"><button id="tripRead">요청문 보기</button><button id="without">파일 없이 연습</button><a href="https://m365.cloud.microsoft/chat" class="" target="_blank" rel="noopener noreferrer">학교 계정 ↗</a></div></div><svg aria-hidden="true" class="art" viewBox="0 0 470 265" fill="none">
+<header><nav class="wrap"><a class="brand" href="#start"><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#2152ca"/><path d="M7 10Q13 9 18 13Q22 9 29 10V25Q22 24 18 28Q13 24 7 25" fill="white"/><path d="M18 13V28" stroke="#2152ca" stroke-width="2"/><circle cx="26" cy="9" r="4" fill="#ffce57"/></svg>쓰로인훈쌤</a><div class="row"><button data-help>실습 가이드</button><a href="#lib">1단계 샘플</a><a href="#make">2단계 만들기</a><a class="go" href="https://copilot.com/home" target="_blank" rel="noopener noreferrer">개인 Copilot ↗</a></div></nav></header>
+<main class="wrap" id="start"><section class="hero"><div class="copy"><div class="eyebrow">쓰로인훈쌤의 교과별 프롬프트 저장소</div><h1>샘플로 익히고<br><span>내 수업으로 만들어요</span></h1><p>먼저 샘플 한 편을 만들어 열어 보세요.<br>패들렛 03에는 2단계에서 만든 내 작품 한 편만 올려요.</p><div class="todayLinks"><a class="primary" href="#lib">1단계　샘플 따라 만들기 · 10분</a><a class="second" href="#make">2단계　나만의 활동지 만들기 · 20분</a></div></div><svg aria-hidden="true" class="art" viewBox="0 0 470 265" fill="none">
 <ellipse cx="251" cy="244" rx="188" ry="12" fill="#bdd8fb"/>
 <circle cx="255" cy="150" r="119" fill="#c9e1ff"/>
 <path d="M40 205Q-4 101 106 96T386 149Q482 115 424 69" stroke="#608bde" stroke-width="2.7" stroke-dasharray="6 7"/>
@@ -28,12 +41,28 @@ dialog{color:inherit;border:none;width:min(680px,94vw);max-width:none;max-height
 <g transform="rotate(35 351 138)" stroke="#163469" stroke-width="3" stroke-linejoin="round"><rect x="338" y="54" width="29" height="139" fill="#ffbf30"/><path d="M338 55v-16q0-6 7-6h15q7 0 7 6v16" fill="#ff7978"/><path d="M338 193 352 226 367 193z" fill="#ffebce"/><path d="m348 215 4 11 5-11Z" fill="#163469"/><path d="M346 65V184" stroke="#ffe79a" stroke-width="6"/></g>
 <path d="m112 23 6 18 19 5-19 7-6 19-7-19-18-7 18-5Z" fill="#ffce45" stroke="#22427f" stroke-width="2.5"/>
 <path d="M404 162v32m-16-16h32" stroke="#2a61ca" stroke-width="6" stroke-linecap="round"/><circle cx="397" cy="223" r="9" fill="#ff8a7b"/><circle cx="61" cy="69" r="6" fill="#4a73df"/></svg></section>
-<div class="finish"><a href="https://kkankong32-alt.github.io/copilot-prompt-lab/slides/#s13" class="" target="_blank" rel="noopener noreferrer"><b>04</b> HTML 저장법 ↗</a><button id="sample"><b>05</b> 완성본 체험하기</button><a href="https://padlet.com/kkankong32/padlet-s026m8zhpbuhb0xcqvj9" class="" target="_blank" rel="noopener noreferrer"><b>06</b> 패들렛 03에 작품 올리기 ↗</a></div>
-<section class="tuning" id="revise"><h2>한 가지씩 바꾸기</h2><p>원하는 수정을 눌러 복사한 뒤 같은 채팅에 붙여넣으세요.</p><div class="fixset"><button data-tune="0">글씨 키우기　⧉</button><button data-tune="1">정답 먼저 숨기기　⧉</button><button data-tune="2">이미지 저장 추가　⧉</button><button data-tune="3">어린이용 디자인　⧉</button></div></section><section aria-labelledby="lib"><div class="bar"><h2 id="lib">내 교과로 만들어 보기<small id="total" aria-live="polite"></small></h2><label class="search"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="q" aria-label="교과와 주제 검색" placeholder="교과, 주제 검색"></label></div>
+<div class="finish"><a href="https://kkankong32-alt.github.io/copilot-prompt-lab/slides/#s13" class="" target="_blank" rel="noopener noreferrer">HTML 저장법 ↗</a><button id="sample">107쪽 완성본 체험</button><a href="https://padlet.com/kkankong32/padlet-s026m8zhpbuhb0xcqvj9" class="" target="_blank" rel="noopener noreferrer">연수 패들렛 ↗</a></div><details class="demoBox" id="demo"><summary>강사 시연　·　사회 3-2 교과서 107쪽 PDF와 요청문</summary><p>패들렛 <b>02</b>에서 ① PDF 한 장을 받고, 아래 프롬프트를 복사하세요.<br>Copilot 일반 채팅에서 <b>＋ → 이미지 및 파일 업로드</b> 후 붙여넣으세요.</p><div class="todayLinks"><a href="https://padlet.com/kkankong32/padlet-s026m8zhpbuhb0xcqvj9" class="" target="_blank" rel="noopener noreferrer">① 패들렛에서 PDF 받기 ↗</a><button class="primary" id="tripCopy">② 프롬프트 복사</button><a href="https://copilot.com/home" class="" target="_blank" rel="noopener noreferrer">③ Copilot 열기 ↗</a></div><div class="extras"><button id="tripRead">요청문 보기</button><button id="without">파일 없이 연습</button><a href="https://m365.cloud.microsoft/chat" class="" target="_blank" rel="noopener noreferrer">학교 계정 ↗</a></div></details>
+<section aria-labelledby="lib"><div class="bar"><h2 id="lib">1단계　샘플 따라 만들기<small id="total" aria-live="polite"></small></h2><label class="search"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="q" aria-label="교과와 주제 검색" placeholder="교과, 주제 검색"></label></div><p class="phase">처음이라면 사회 ‘셔틀버스를 탈 수 있을까?’를 추천해요. 예시 실행 → 프롬프트 복사 → Copilot → 연습.html 저장. <b>연습용은 제출하지 않아요.</b> <a href="#make">2단계로 이동 ↓</a></p><p class="phase">‘6교과 복사’는 통합본 요청문이에요. 한 과목만 만들 때는 ‘이 교과만 만들기’를 선택하세요.<a href="https://copilot.com/home" target="_blank" rel="noopener noreferrer">개인 Copilot ↗</a><a href="https://m365.cloud.microsoft/chat" target="_blank" rel="noopener noreferrer">학교 Copilot ↗</a></p>
 <div class="chips" id="chips" aria-label="교과 선택"></div>
 <div id="grid" class="grid"></div><div class="empty" id="empty" hidden>맞는 활동이 없어요. <button class="dim" id="reset">전체 보기</button></div>
 <noscript>브라우저에서 JavaScript를 사용할 수 있어야 예시를 실행할 수 있습니다.</noscript>
-<details class="notice"><summary>‘실행 확인’은 어디까지 확인했나요?</summary><p>학교용 Copilot Chat에 실제로 보낸 원문과 그 응답의 HTML을 짝지었습니다. 과학은 설계·제작·수정을 이어서 요청했고, 사회는 텍스트와 PDF를 각각 새 대화에서 시험했습니다. 나머지 여섯 교과는 한 요청으로 만든 통합본에서 탭마다 조작과 한글 결과 카드를 확인했습니다.</p><p>같은 요청에도 생성 결과는 달라질 수 있습니다. 수업 전 직접 개념과 기능을 확인하세요. 저장소 사이트는 Codex로 제작했고, 활동지 예시는 Copilot이 생성했습니다. 예시는 각자 브라우저에서 작동하며 입력한 글은 자동 제출되지 않습니다. 창을 닫기 전에 결과를 남겨 주세요.</p></details></section>
+<details class="notice"><summary>‘실행 확인’은 어디까지 확인했나요?</summary><p>학교용 Copilot Chat에 실제로 보낸 원문과 그 응답의 HTML을 짝지었습니다. 과학은 설계·제작·수정을 이어서 요청했고, 사회는 텍스트와 PDF를 각각 새 대화에서 시험했습니다. 나머지 여섯 교과는 한 요청으로 만든 통합본에서 탭마다 조작과 한글 결과 카드를 확인했습니다.</p><p>같은 요청에도 생성 결과는 달라질 수 있습니다. 수업 전 직접 개념과 기능을 확인하세요. 저장소 사이트는 Codex로 제작했고, 활동지 예시는 Copilot이 생성했습니다. 예시는 각자 브라우저에서 작동하며 입력한 글은 자동 제출되지 않습니다. 창을 닫기 전에 결과를 남겨 주세요.</p></details></section><section id="make" aria-labelledby="mkTitle">
+<div class="mkTop"><div><div class="eyebrow">2단계　/　20분　·　최종 작품</div><h2 id="mkTitle">나만의 활동지 만들기</h2></div><a href="#lib">↑ 샘플 다시 보기</a></div>
+<p>내일 가르칠 수업을 떠올려 보세요. 다섯 칸을 채우면 Copilot에 보낼 요청문이 완성됩니다.</p>
+<div class="mkGrid"><div class="mkForm">
+<div class="mkPair"><label>학년<input id="mkGrade" placeholder="초등 5학년" maxlength="40"></label><label>교과<input id="mkSubject" placeholder="사회" maxlength="40"></label></div>
+<label>학습 주제<input id="mkTopic" placeholder="우리 지역의 인구 변화" maxlength="110"></label>
+<label>학생이 직접 할 활동<textarea id="mkAction" rows="2" maxlength="400" placeholder="두 시기의 막대그래프를 번갈아 보고 인구가 늘어난 마을 고르기"></textarea></label>
+<label>학생이 남길 생각 한 줄<textarea id="mkReason" rows="2" maxlength="300" placeholder="두 시기의 수치를 근거로 그 마을을 고른 이유 설명하기"></textarea></label>
+<p>개인정보나 교과서 원문은 적지 마세요. 새로고침하면 입력이 사라져요.</p></div>
+<div class="mkPreview"><div class="mkTop"><b>내 프롬프트</b><strong id="mkCount" aria-live="polite">0 / 5</strong></div>
+<textarea id="mkResult" readonly aria-label="내 프롬프트 미리보기" rows="8"></textarea>
+<button class="solid" id="mkCopy">내 프롬프트 복사</button>
+<div class="mkTop"><a href="https://copilot.com/home" target="_blank" rel="noopener noreferrer">개인 Copilot ↗</a><a href="https://m365.cloud.microsoft/chat" target="_blank" rel="noopener noreferrer">학교 Copilot ↗</a></div>
+<p>새 채팅에 붙여넣고 코드를 받아 <b>내수업.html</b>로 저장하세요. 실제로 열어 조작과 한글 인쇄를 확인하세요.</p>
+</div></div>
+<div class="mkFoot"><a href="https://kkankong32-alt.github.io/copilot-prompt-lab/slides/#s13" target="_blank" rel="noopener noreferrer">HTML 저장법 ↗</a><a href="#revise">한 가지 수정하기 ↓</a><a class="go" href="https://padlet.com/kkankong32/padlet-s026m8zhpbuhb0xcqvj9" target="_blank" rel="noopener noreferrer">03에 최종 작품 전시 ↗</a></div>
+</section><section class="tuning" id="revise"><h2>한 가지씩 바꾸기</h2><p>원하는 수정을 눌러 복사한 뒤 같은 채팅에 붙여넣으세요.</p><div class="fixset"><button data-tune="0">글씨 키우기　⧉</button><button data-tune="1">정답 먼저 숨기기　⧉</button><button data-tune="2">이미지 저장 추가　⧉</button><button data-tune="3">어린이용 디자인　⧉</button></div></section><p class="phase">2단계 작품만 패들렛 03에 올려 주세요. [교과] 주제와 한 줄 소개, HTML 파일이나 실행 화면·결과 링크를 함께 올리고 동료 한 분께 댓글을 남겨 보세요. <a href="https://padlet.com/kkankong32/padlet-s026m8zhpbuhb0xcqvj9" target="_blank" rel="noopener noreferrer">03 작품 전시 · 04 선물 · 05 소감 ↗</a></p>
 <details class="classguide"><summary>교실에서 배포하고 제출받기 · Forms 선택 활용</summary><div class="guide">
 <section><h3><b>01</b> 활동지 건네기</h3><p>예시에서 HTML을 내려받거나 Copilot의 코드를 저장하세요. 학교가 허용하는 학급 게시판에 올리고 학생 기기에서 열어 보세요.</p><button class="dim" data-help>저장 및 오류 해결 →</button></section>
 <section><h3><b>02</b> Forms로 받기</h3><p>카드의 ‘Forms 질문’에서 문항을 복사해 일반 양식에 넣으세요. 학생은 응답 링크에서 근거를 붙여 넣고 직접 제출합니다.</p><a href="https://forms.office.com/" target="_blank" rel="noopener noreferrer">Microsoft Forms 열기 ↗</a></section>
@@ -103,9 +132,9 @@ function detail(a,step=0,solo=false){
  $('body').querySelectorAll('[data-step]').forEach(el=>el.onclick=()=>detail(a,+el.dataset.step));$('body').querySelectorAll('[data-solo]').forEach(el=>el.onclick=()=>detail(a,0,el.dataset.solo==='1'))
 }
 function help(){
- show('교과서 한 장으로 시작하기',`<h3>1. 패들렛 02에서 PDF 받기</h3><p>① 107쪽 한 장을 내려받으세요. 허용된 자료만 사용하고 개인정보는 넣지 마세요.</p>
-<h3>2. Copilot 일반 채팅에서 만들기</h3><p>첫 화면에서 프롬프트를 복사합니다. ＋ → 이미지 및 파일 업로드로 PDF를 첨부하고 요청문을 붙여넣습니다. 파일이 안 올라가면 ‘파일 없이 연습’을 누르세요.</p>
-<h3>3. HTML을 저장하고 공유하기</h3><p>코드 복사 → 메모장 붙여넣기 → Ctrl + Shift + S → 모든 파일, 교통.html, UTF-8 → 저장. 더블클릭으로 실행한 다음 패들렛 03에 올려 보세요.</p><p><a href="https://padlet.com/kkankong32/padlet-s026m8zhpbuhb0xcqvj9" class="" target="_blank" rel="noopener noreferrer">패들렛 열기 ↗</a>　<a href="https://kkankong32-alt.github.io/copilot-prompt-lab/slides/#s13" class="" target="_blank" rel="noopener noreferrer">저장 화면 보기 ↗</a></p>
+ show('오늘의 두 단계 실습',`<h3>1단계 · 샘플 따라 만들기 (10분)</h3><p>예시를 열어 보고 요청문을 Copilot에 붙여넣으세요. 받은 코드를 연습.html로 저장해 실행하세요. 제출은 생략해요.</p>
+<h3>2단계 · 나만의 활동지 만들기 (20분)</h3><p>학년, 교과, 학습 주제, 학생 활동, 남길 생각을 입력하세요. 내 프롬프트를 복사해 새 채팅에 넣고, 결과를 실행한 뒤 한 가지를 수정해 보세요.</p>
+<h3>3. HTML을 저장하고 공유하기</h3><p>코드 복사 → 메모장 붙여넣기 → Ctrl + Shift + S → 모든 파일, 내수업.html, UTF-8 → 저장. 더블클릭으로 실행한 다음 2단계 작품만 패들렛 03에 올려 보세요.</p><p><a href="https://padlet.com/kkankong32/padlet-s026m8zhpbuhb0xcqvj9" class="" target="_blank" rel="noopener noreferrer">패들렛 열기 ↗</a>　<a href="https://kkankong32-alt.github.io/copilot-prompt-lab/slides/#s13" class="" target="_blank" rel="noopener noreferrer">저장 화면 보기 ↗</a></p>
  <details><summary>미리 보기가 없거나 생성이 늦으면</summary><p>코드 블록 안의 내용만 복사한 뒤 메모장에서 다른 이름으로 저장을 누르세요. 파일 형식은 모든 파일, 인코딩은 UTF-8로 설정해 교통.html로 저장합니다. .txt가 붙지 않았는지 확인한 뒤 브라우저에서 여세요. 3분 넘게 막히면 패들렛 02에서 실제 완성본 HTML을 받아 합류하세요.</p></details>
  <details><summary>버튼이 움직이지 않을 때</summary><p>누른 버튼, 기대한 변화, 실제 현상을 한 줄로 정리하세요. 아래 문구의 괄호를 바꿔 같은 대화에서 요청해 보세요.</p><button class="dim" id="fix">수정 문구 복사 · 응용</button></details>
  <details><summary>학생에게 배포하고 제출받는 방법</summary><p>학생에게는 내려받은 HTML이나 승인받은 실행 링크를 전달하세요. Forms의 응답 수집 링크는 따로 줍니다. 학생이 근거를 직접 붙여 넣고 제출해야 교사가 확인할 수 있어요. 파일 첨부는 조직 내부 등 응답 조건이 맞을 때만 사용하세요.</p></details>
@@ -143,5 +172,26 @@ document.addEventListener('click',async e=>{
  $('one').onclick=()=>copyText(a.q1,'첫 문항 복사 완료');$('two').onclick=()=>copyText(a.q2,'둘째 문항 복사 완료');break;
  }
 });
+const mkFields=['mkGrade','mkSubject','mkTopic','mkAction','mkReason'].map($);
+function updateMaker(){
+const v=mkFields.map(x=>x.value.trim()),missing=v.findIndex(x=>!x);
+const count=v.filter(Boolean).length;
+$('mkCount').textContent=count+' / 5'+(count===5?'　완성':'');
+const [grade,subject,topic,act,thought]=v.map((x,i)=>x||['[학년]','[교과]','[주제]','[직접 할 활동]','[학생이 남길 생각]'][i]);
+$('mkResult').value=`${grade} ${subject} 수업에서 사용할 ‘${topic}’ 디지털 활동지를 만들어 줘.
+
+1. 관찰하기 — 학년 수준에 맞는 짧은 상황과 자료를 먼저 보여 줘. 직접 만든 예시 자료를 사용하고 가상의 수치나 상황은 그렇게 표시해 줘.
+2. 해 보기 — ${act}. 학생이 버튼이나 선택지를 조작하면 결과가 즉시 달라지게 해 줘. 선택을 바꾸면 이전 피드백을 지우고, 정답이 있는 활동은 학생이 확인을 누른 다음에만 설명을 보여 줘.
+3. 한 줄 쓰기 — ${thought}. 관찰한 것을 근거로 자기 말로 적을 입력 칸을 넣어 줘. 열린 질문은 정답을 정해 두지 마.
+
+큰 한글과 명확한 버튼을 사용하고 휴대폰에서도 가로로 넘치지 않게 해 줘. 처음부터 버튼과 인쇄·PDF 저장 버튼을 넣어 줘. 인쇄할 때 주제, 조작 결과와 학생이 쓴 문장이 모두 보이도록 긴 글도 줄바꿈해 줘. 개인정보를 묻거나 서버로 전송하지 마.
+외부 라이브러리나 로그인 없이 브라우저에서 바로 열리는 HTML 한 파일로 만들어 줘. CSS와 JavaScript를 포함한 전체 코드를 코드 블록 하나로 보내 줘.`;
+return missing;
+}
+mkFields.forEach(el=>el.addEventListener('input',updateMaker));
+$('mkCopy').onclick=()=>{const i=updateMaker();if(i>=0){mkFields[i].focus();toast('빈칸을 채워 주세요. '+['학년','교과','학습 주제','학생이 직접 할 활동','학생이 남길 생각'][i]+'부터 적어 보세요.');return}copyText($('mkResult').value,'복사했어요. Copilot 새 채팅에 붙여넣으세요.')};
+updateMaker();
+function demoOpen(){if(location.hash==='#demo')$('demo').open=true}
+window.addEventListener('hashchange',demoOpen);demoOpen();
 render();
 </script></body></html>
